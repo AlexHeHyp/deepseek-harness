@@ -1,0 +1,173 @@
+/* Picture versions, reference assignments and the job queue. */
+.media {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.media .actions {
+  gap: 4px;
+}
+.media button {
+  font-size: 13px;
+  padding-inline: 9px;
+}
+.art-tile {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(145deg, var(--bg), var(--tint));
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.art-tile svg {
+  width: 44px;
+  height: 44px;
+  color: var(--accent);
+  opacity: 0.55;
+  stroke-width: 1.2;
+}
+.art-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.art-tile span {
+  position: absolute;
+  bottom: 8px;
+  left: 9px;
+  background: #17172ccc;
+  color: white;
+  padding: 4px 9px;
+  font-size: 12px;
+  border-radius: 7px;
+}
+.shot .media {
+  width: 214px;
+  max-width: 100%;
+}
+.shot .art-tile {
+  height: 128px;
+}
+.card .media {
+  margin: 10px 0 16px;
+}
+.art-banner,
+.version > div,
+.batch,
+.batch-item,
+[data-engine] {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+[data-engine][hidden] {
+  display: none;
+}
+.art-banner {
+  background: linear-gradient(120deg, var(--surface), var(--tint));
+  overflow-wrap: anywhere;
+}
+.art-banner svg,
+.log > svg {
+  color: var(--accent);
+}
+.art-warning {
+  color: var(--danger);
+  font-size: 13px;
+}
+.version,
+.batch-item {
+  border: 1px solid var(--line);
+  padding: 14px;
+  border-radius: 12px;
+}
+.version {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: start;
+}
+.version > div {
+  flex: 1 1 240px;
+}
+.version > a {
+  width: 174px;
+  max-width: 100%;
+}
+.version img,
+.log img {
+  width: 100%;
+  max-height: 255px;
+  object-fit: contain;
+  background: var(--bg);
+  border-radius: 9px;
+}
+.version a {
+  color: var(--accent);
+}
+.log img {
+  width: 100px;
+  height: 88px;
+}
+.log > svg {
+  width: 42px;
+  height: 42px;
+  margin: 0 29px;
+}
+.log .actions,
+.log p {
+  margin-top: 6px;
+}
+.batch-item label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+}
+.refstrip,
+.refstrip span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+.refstrip {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.refstrip span {
+  padding: 4px 9px;
+  background: var(--tint);
+  border-radius: 8px;
+  max-width: 100%;
+}
+.refstrip span img {
+  width: 37px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (max-width: 760px) {
+  .shot .media {
+    flex: 1 1 75%;
+  }
+  .shot .art-tile {
+    height: 176px;
+  }
+  .log > svg {
+    margin: 0;
+  }
+  .log img {
+    width: 68px;
+    height: 70px;
+  }
+  .version > a {
+    width: 100%;
+  }
+}

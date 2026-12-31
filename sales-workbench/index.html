@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>云帆 · 销售工作台</title>
+    <link rel="stylesheet" href="/sales.css" />
+    <script type="module" src="/sales.js"></script>
+  </head>
+  <body>
+    <aside>
+      <header>
+        <svg viewBox="0 0 40 40" width="38" height="38">
+          <rect width="40" height="40" rx="12" fill="#5366ff" />
+          <path fill="white" d="M7 26 23 7l-5 19zM21 26l4-15 8 15zM7 29h26l-5 4H12z" />
+        </svg>
+        <div>云帆销售<small>SALES WORKSPACE</small></div>
+      </header>
+      <nav></nav>
+      <footer>
+        <span id="model"></span
+        ><select id="space" aria-label="选择工作空间">
+          <option value="demo">演示空间</option>
+          <option value="live">团队空间</option>
+        </select>
+      </footer>
+    </aside>
+    <main><div id="page">正在加载工作台…</div></main>
+    <dialog><form id="editor"></form></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

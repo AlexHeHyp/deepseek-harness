@@ -1,0 +1,5 @@
+- id: remote-connection
+  disabled: true
+- insert:
+    - id: sales-workbench
+      name: ./workbench.mjs

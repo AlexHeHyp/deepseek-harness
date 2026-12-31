@@ -1,0 +1,117 @@
+/* Selected frames remain visible while the queue advances. */
+.clip-banner,
+.take,
+.clip-card {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.clip-card {
+  align-content: start;
+  grid-template-rows: auto auto auto auto;
+}
+.clip-banner p,
+.clip-card h3,
+.clip-banner h3,
+.take p {
+  margin: 0;
+}
+.clip-screen {
+  width: 100%;
+  height: 180px;
+  position: relative;
+  padding: 0;
+  background: #161622;
+  overflow: hidden;
+  color: #fff;
+  border-radius: 12px;
+}
+.clip-screen:hover {
+  background: #222237;
+}
+.clip-screen img,
+.clip-screen video {
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.clip-screen span {
+  position: absolute;
+  left: 10px;
+  bottom: 9px;
+  background: #121222de;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+}
+.clip-screen svg {
+  width: 36px;
+  height: 36px;
+  color: #afa8ee;
+}
+.clip-description {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.film-actions {
+  gap: 6px;
+  margin-top: 10px;
+}
+.film-actions button {
+  font-size: 13px;
+  padding-inline: 10px;
+}
+.clip-choice img {
+  width: 54px;
+  height: 64px;
+  object-fit: contain;
+  background: var(--bg);
+  border-radius: 6px;
+}
+.clip-choice label {
+  overflow-wrap: anywhere;
+}
+.clip-choice label:has(select) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.clip-tabs button {
+  font-size: 13px;
+  padding-inline: 10px;
+}
+.clip-card .film-actions {
+  align-self: end;
+}
+.clip-choice input[type='checkbox'] {
+  flex: none;
+}
+.take {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.take video {
+  width: 100%;
+  max-height: 42vh;
+  background: #141421;
+  border-radius: 9px;
+}
+.take a {
+  color: var(--accent);
+  padding: 8px;
+}
+@media (max-width: 760px) {
+  .clip-card {
+    gap: 9px;
+  }
+  .clip-choice label {
+    flex-wrap: wrap;
+  }
+  .film-actions button {
+    min-height: 40px;
+  }
+}

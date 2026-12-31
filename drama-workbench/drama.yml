@@ -1,0 +1,5 @@
+- id: remote-connection
+  disabled: true
+- insert:
+    - id: drama-workbench
+      name: ./workbench.mjs
